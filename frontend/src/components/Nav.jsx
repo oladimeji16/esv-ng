@@ -18,7 +18,7 @@ export default function Nav() {
         {/* Desktop links */}
         <div className="hidden md:flex items-center gap-8 font-sans text-sm uppercase tracking-wide text-charcoal-text">
           <Link to="/shop" className="hover:text-burgundy transition-colors">Shop</Link>
-          <Link to="/bespoke" className="hover:text-burgundy transition-colors">Orders</Link>
+          <Link to="/sketch" className="hover:text-burgundy transition-colors">Sketch</Link>
           <Link to="/about" className="hover:text-burgundy transition-colors">About</Link>
           <Link to="/contact" className="hover:text-burgundy transition-colors">Contact</Link>
         </div>

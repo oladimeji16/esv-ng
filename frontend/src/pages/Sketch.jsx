@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import Button from '../components/Button'
 
-export default function Bespoke() {
+export default function Sketch() {
   const [form, setForm] = useState({
     customerName: '',
     contact: '',
@@ -62,8 +62,8 @@ export default function Bespoke() {
       <main className="flex-1 flex flex-col items-center justify-center gap-4 bg-ivory px-8 text-center">
         <h1 className="font-serif text-3xl text-charcoal-text">Thank you</h1>
         <p className="font-sans text-charcoal-text/70 max-w-md">
-          Your bespoke request has been received. Mariam's studio will reach out to you directly
-          within 2–3 business days to begin the consultation.
+          Your sketch request has been received. Mariam's studio will reach out to you directly
+          within 2–3 business days to begin the conversation.
         </p>
       </main>
     )
@@ -72,9 +72,10 @@ export default function Bespoke() {
   return (
     <main className="flex-1 bg-ivory px-8 py-16">
       <div className="max-w-2xl mx-auto">
-        <h1 className="font-serif text-4xl text-charcoal-text mb-3 text-center">Bespoke Consultation</h1>
+        <h1 className="font-serif text-4xl text-charcoal-text mb-3 text-center">Submit a Sketch</h1>
         <p className="font-sans text-charcoal-text/60 text-center mb-12">
-          Tell us about the piece you're imagining, and we'll begin the conversation from there.
+          Have an idea in mind? Tell us about the piece you're imagining, and we'll begin the
+          conversation from there.
         </p>
 
         <form onSubmit={handleSubmit} className="flex flex-col gap-5">
@@ -210,8 +211,9 @@ export default function Bespoke() {
           </div>
 
           <p className="font-sans text-xs text-charcoal-text/50">
-            Reference image upload will be available soon — for now, feel free to mention any
-            inspiration in the notes above, or send images directly via WhatsApp once we're in touch.
+            Sketch or reference image upload will be available soon — for now, feel free to
+            describe your idea in the notes above, or send sketches directly via WhatsApp once
+            we're in touch.
           </p>
 
           {error && <p className="font-sans text-sm text-burgundy">{error}</p>}

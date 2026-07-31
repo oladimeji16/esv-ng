@@ -14,7 +14,7 @@ export default function Footer() {
           <h4 className="font-sans text-sm uppercase tracking-wide mb-4 text-blush">Explore</h4>
           <ul className="flex flex-col gap-2 font-sans text-sm text-bone">
             <li><a href="/shop" className="hover:text-ivory transition-colors">Shop</a></li>
-            <li><a href="/bespoke" className="hover:text-ivory transition-colors">Orders</a></li>
+            <li><a href="/sketch" className="hover:text-ivory transition-colors">Orders</a></li>
             <li><a href="/about" className="hover:text-ivory transition-colors">The Designer</a></li>
             <li><a href="/contact" className="hover:text-ivory transition-colors">Contact</a></li>
           </ul>
