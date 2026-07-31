@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.local
+dist/
+dist-ssr/
+generated/
+*.log
+.DS_Store
+.agents/
+.claude/
+.windsurf/
+skills-lock.json

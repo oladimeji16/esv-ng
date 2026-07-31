@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand colors */
+  --color-ivory: #FAF6F0;
+  --color-sand: #E8DFD3;
+  --color-bone: #DCD3C3;
+  --color-burgundy: #5C1A22;
+  --color-burgundy-dark: #3D1017;
+  --color-blush: #D9B8A9;
+  --color-charcoal-text: #2B2622;
+
+  /* Fonts */
+  --font-serif: "Fraunces", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--color-burgundy);
+    outline-offset: 2px;
+  }
+}
