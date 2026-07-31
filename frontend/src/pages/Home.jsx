@@ -37,7 +37,7 @@ export default function Home() {
             Made for the woman who is still becoming
           </h1>
           <p className="font-sans text-ivory/80 mt-4 max-w-md">
-            Bespoke pieces built on structure and flow — fashion as personal armor, tailored to your story.
+            Contemporary pieces built on structure and flow — fashion as personal armor, tailored to your story.
           </p>
         </motion.div>
       </section>
