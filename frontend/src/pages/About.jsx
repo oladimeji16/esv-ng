@@ -42,14 +42,24 @@ export default function About() {
 
           <div className="flex flex-col gap-6 font-sans text-charcoal-text/80 leading-relaxed">
             <p>
-              Mariam Owolabi founded Esv.ng after a decade of feeling like her clothes never quite
-              matched who she actually was — either too rigid and corporate, or too soft and
-              forgettable. She started sewing her own pieces out of necessity, then out of obsession,
-              and eventually realized other women were asking her to make pieces for them too.
+              Mariam's story doesn't start with a childhood love of fabric and needle. When she was
+              first asked to learn tailoring, she resisted. It wasn't her thing, not at first. What
+              changed this was making pieces for herself, for the events and moments in her own life.
             </p>
             <p>
-              Esv.ng grew out of that in-between space: structured enough to hold you up on your
-              hardest days, soft enough to let you still feel like yourself underneath it all.
+              That's when she noticed something: she'd always known what suited her, what fit her body
+              and her personality, long before she had the skill to make it herself.
+            </p>
+            <p>
+              That instinct, for knowing yourself even before you have the words for it, became the
+              foundation of Esv.ng. Sewing then became more than a craft.
+            </p>
+            <p>
+              It's still where she goes when the world feels like too much.
+            </p>
+            <p>
+              There's a particular satisfaction she gets in creating something out of nothing, and an
+              even deeper pride in watching a piece she created move through the world on someone else.
             </p>
           </div>
         </div>
@@ -74,7 +84,7 @@ export default function About() {
             </div>
             <h2 className="font-serif text-xl text-charcoal-text mb-3">01. Consultation</h2>
             <p className="font-sans text-sm text-charcoal-text/70 leading-relaxed">
-              Every bespoke piece starts with a conversation — about the occasion, the feeling
+              Every Contemporary piece starts with a conversation — about the occasion, the feeling
               you're chasing, and the parts of yourself you want the piece to hold.
             </p>
           </div>
